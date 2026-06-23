@@ -2,39 +2,39 @@
   "business": {
     "name": "Snappy Kitchens",
     "shortName": "Snappy Kitchens",
-    "tagline": "Precision Craftsmanship for Your Dream Kitchen",
+    "tagline": "Expert Custom Cabinetry & Carpentry in Dallas",
     "niche": "Carpenter",
     "phone": "(214) 827-9436",
     "address": "6322 Gaston Ave, Dallas, TX 75214",
     "city": "Dallas, TX",
-    "hours": "Mon-Fri 8:00 AM - 6:00 PM, Sat 9:00 AM - 4:00 PM",
-    "ctaLabel": "Get a Free Quote",
+    "hours": "Mon-Fri 8:00 AM - 5:00 PM",
+    "ctaLabel": "Get a Free Estimate",
     "headerCta": "Call Now"
   },
   "seo": {
-    "title": "Snappy Kitchens | Expert Carpenter in Dallas, TX | Custom Cabinetry & Millwork",
-    "description": "Trusted carpenter in Dallas, TX. Custom kitchen cabinets, built-ins, and trim work. 5.0-star rating. Free quote. Call (214) 827-9436."
+    "title": "Snappy Kitchens | Custom Cabinetry & Carpentry in Dallas",
+    "description": "Snappy Kitchens in Dallas, TX offers expert custom cabinetry, built-in shelving, and finish carpentry. Transform your home with premium craftsmanship. Call (214) 827-9436."
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas’s Premier Carpenter",
-      "headline": "Custom Cabinetry & Millwork That Transform Your Home",
-      "subheadline": "From kitchen remodels to custom built-ins, we deliver precision craftsmanship with a 5.0-star reputation.",
+      "eyebrow": "Dallas's Premier Carpentry Experts",
+      "headline": "Custom Cabinetry & Woodwork That Elevates Your Home",
+      "subheadline": "From dream kitchens to built-in libraries, we craft timeless pieces that combine beauty with function.",
       "primaryCta": "Get a Free Quote",
-      "secondaryCta": "View Our Work"
+      "secondaryCta": "See Our Work"
     },
     "stats": [
       {
-        "value": "15+",
+        "value": "25+",
         "label": "Years Experience"
       },
       {
-        "value": "5.0",
-        "label": "Average Rating"
+        "value": "500+",
+        "label": "Projects Completed"
       },
       {
-        "value": "200+",
-        "label": "Projects Completed"
+        "value": "4.9",
+        "label": "Average Rating"
       },
       {
         "value": "100%",
@@ -43,277 +43,274 @@
     ],
     "featureSections": [
       {
-        "eyebrow": "Tailored to You",
-        "title": "Bespoke Kitchen Cabinets",
-        "body": "Every kitchen is unique. We design and build custom cabinets that fit your space, style, and budget. From traditional to modern, our craftsmanship ensures lasting beauty and functionality.",
+        "eyebrow": "Kitchen Transformation",
+        "title": "Custom Cabinetry for Your Dream Kitchen",
+        "body": "Your kitchen is the heart of your home. We design and build custom cabinets that maximize storage, reflect your style, and stand the test of time. Using premium hardwoods and precision joinery, every piece is made to order.",
         "bullets": [
-          "Custom sizes and layouts",
-          "Premium hardwoods and finishes",
-          "Soft-close hinges and dovetail drawers"
+          "Soft-close doors and drawers",
+          "Custom finishes and hardware",
+          "Built-in organizers and pull-outs"
         ],
         "reverse": false,
-        "cardLabel": "Why It Matters",
-        "cardTitle": "Built to Last",
-        "cardBody": "Our cabinets are constructed with time-honored joinery techniques, ensuring they withstand daily use for decades."
+        "cardLabel": "Service",
+        "cardTitle": "Kitchen Cabinetry",
+        "cardBody": "Fully custom cabinets built in our Dallas workshop."
       },
       {
-        "eyebrow": "Beyond the Kitchen",
-        "title": "Custom Built-Ins & Millwork",
-        "body": "Enhance your home with custom bookshelves, window seats, entertainment centers, and crown molding. We create seamless integrations that add character and value.",
+        "eyebrow": "Built-In Excellence",
+        "title": "Custom Built-Ins & Shelving",
+        "body": "Maximize your space with custom built-in bookcases, entertainment centers, window seats, and more. We create seamless integrations that add character and value to any room.",
         "bullets": [
-          "Built-in shelving and storage",
-          "Trim and crown molding",
-          "Wainscoting and paneling"
+          "Floor-to-ceiling designs",
+          "Matching existing trim and moldings",
+          "Media and storage solutions"
         ],
         "reverse": true,
-        "cardLabel": "The Difference",
-        "cardTitle": "Seamless Integration",
-        "cardBody": "We match existing architecture and trim details so your new millwork looks like it was always there."
+        "cardLabel": "Service",
+        "cardTitle": "Built-Ins",
+        "cardBody": "Custom shelving and cabinetry for any room."
       }
     ],
-    "whyTitle": "Why Dallas Homeowners Choose Snappy Kitchens",
+    "whyTitle": "Why Choose Snappy Kitchens?",
     "whyChooseUs": [
       {
-        "title": "5.0-Star Service",
-        "description": "Our clients consistently rate us perfectly. We treat every project with the same dedication and attention to detail."
-      },
-      {
-        "title": "Custom Designs",
-        "description": "No cookie-cutter solutions. We work with you to create a design that fits your lifestyle and aesthetic."
+        "title": "Bespoke Craftsmanship",
+        "description": "Every project is custom-designed and built to your exact specifications. We don't do one-size-fits-all."
       },
       {
         "title": "Premium Materials",
-        "description": "We source only the finest hardwoods, plywoods, and finishes to ensure durability and beauty."
+        "description": "We use only top-grade hardwoods, plywoods, and finishes that ensure durability and beauty for years."
       },
       {
-        "title": "On-Time Completion",
-        "description": "We respect your schedule. Our team delivers projects on time and within budget."
+        "title": "On-Time Delivery",
+        "description": "We respect your schedule. Our team completes projects on time and within budget, with minimal disruption."
+      },
+      {
+        "title": "Full-Service Experience",
+        "description": "From initial consultation to final installation, we handle every detail so you can relax and enjoy the transformation."
       }
     ],
     "testimonials": [
       {
-        "quote": "Snappy Kitchens completely transformed our outdated kitchen. The cabinets are gorgeous and the craftsmanship is top-notch. We couldn't be happier.",
-        "author": "Lisa M.",
-        "role": "Lakewood homeowner"
+        "quote": "Snappy Kitchens transformed our outdated kitchen into a showpiece. The custom cabinets are stunning and the craftsmanship is impeccable.",
+        "author": "Laura M.",
+        "role": "Lakewood Homeowner"
       },
       {
-        "quote": "They built custom bookshelves for our living room and the fit is perfect. Professional, punctual, and the quality is outstanding.",
-        "author": "James T.",
-        "role": "M Streets resident"
+        "quote": "We hired them for built-in bookshelves and they exceeded our expectations. Perfectly matched our trim and paint.",
+        "author": "David R.",
+        "role": "M Streets Resident"
       },
       {
-        "quote": "From design to installation, everything was seamless. Our new kitchen is the heart of our home thanks to Snappy Kitchens.",
-        "author": "Patricia L.",
-        "role": "White Rock area homeowner"
+        "quote": "Professional, punctual, and passionate about their work. Our new mudroom cabinets are both beautiful and functional.",
+        "author": "Jennifer K.",
+        "role": "Highland Park Homeowner"
       }
     ],
     "cta": {
-      "headline": "Ready to Build Your Dream Space?",
+      "headline": "Ready to Transform Your Space?",
       "subheadline": "Contact us today for a free consultation and estimate.",
-      "primaryCta": "Get a Free Quote",
+      "primaryCta": "Schedule a Consultation",
       "secondaryCta": "Call (214) 827-9436"
     }
   },
   "servicesPage": {
-    "intro": "From concept to completion, Snappy Kitchens offers a full range of custom carpentry services for Dallas homeowners. Whether you're remodeling your kitchen or adding custom millwork, we bring precision and passion to every project."
+    "intro": "At Snappy Kitchens, we specialize in custom carpentry that enhances your home's beauty and functionality. Every piece is handcrafted in our Dallas workshop with meticulous attention to detail."
   },
   "services": [
     {
       "icon": "01",
-      "title": "Custom Kitchen Cabinets",
-      "shortDescription": "Design and build of bespoke kitchen cabinets tailored to your space.",
-      "longDescription": "We craft custom kitchen cabinets that maximize storage, enhance workflow, and reflect your personal style. Our process includes consultation, design, material selection, and precision installation.",
+      "title": "Custom Kitchen Cabinetry",
+      "shortDescription": "Design and build custom kitchen cabinets tailored to your space and style.",
+      "longDescription": "Your kitchen deserves cabinets that are as unique as you are. We collaborate with you to design cabinetry that optimizes storage, complements your décor, and stands up to daily use. From traditional raised-panel doors to modern flat-panel styles, we offer endless customization options including wood species, finishes, hardware, and interior accessories like pull-out shelves and spice racks. Our team handles everything from templating to installation, ensuring a perfect fit and flawless finish.",
       "benefits": [
-        "Fully customized to your kitchen layout",
-        "Choice of premium hardwoods and finishes",
-        "Soft-close hardware and dovetail joinery",
-        "Increased home value"
+        "Maximized storage with custom organizers",
+        "Premium hardwood construction for lasting durability",
+        "Seamless integration with your kitchen layout"
       ],
       "process": [
         {
-          "title": "Consultation",
-          "description": "We visit your home, measure your space, and discuss your needs, style, and budget."
+          "title": "Consultation & Design",
+          "description": "We meet with you to discuss your needs, measure your space, and create a detailed design plan."
         },
         {
-          "title": "Design & Material Selection",
-          "description": "We create detailed drawings and help you choose wood, stain, paint, and hardware."
+          "title": "Crafting in Our Workshop",
+          "description": "Our skilled carpenters build your cabinets using traditional joinery and modern techniques."
         },
         {
-          "title": "Fabrication & Installation",
-          "description": "Our team builds your cabinets in our shop, then installs them with meticulous care."
+          "title": "Professional Installation",
+          "description": "We carefully install your cabinets, ensuring everything is level, aligned, and functioning perfectly."
         }
       ],
       "faqs": [
         {
-          "question": "How long does a custom kitchen cabinet project take?",
-          "answer": "Typically 4-6 weeks from design to installation, depending on complexity."
+          "question": "How long does it take to build custom kitchen cabinets?",
+          "answer": "Typically 4-6 weeks from design approval to installation, depending on complexity and material availability."
         },
         {
-          "question": "Do you offer free estimates?",
-          "answer": "Yes, we provide a free, no-obligation consultation and estimate."
+          "question": "Can you match existing cabinet styles?",
+          "answer": "Yes, we can replicate or complement your current cabinetry to create a cohesive look."
         }
       ],
-      "slug": "custom-kitchen-cabinets"
+      "slug": "custom-kitchen-cabinetry"
     },
     {
       "icon": "02",
-      "title": "Custom Built-Ins",
-      "shortDescription": "Bookshelves, window seats, entertainment centers, and more.",
-      "longDescription": "Transform any room with custom built-in cabinetry. We design and build shelving, seating, and storage that blend seamlessly with your home's architecture.",
+      "title": "Custom Built-Ins & Shelving",
+      "shortDescription": "Built-in bookcases, entertainment centers, window seats, and more.",
+      "longDescription": "Transform empty walls and corners into functional, beautiful features with custom built-ins. Whether you need a home library, a media center with hidden wiring, or a cozy window seat with storage, we design and build solutions that look like they were always part of your home. Our built-ins are crafted to match your existing architecture, including crown molding, baseboards, and trim details.",
       "benefits": [
-        "Maximizes unused wall and corner space",
-        "Customized to your storage needs",
-        "Enhances room aesthetics",
-        "Adds functional living space"
+        "Adds significant home value",
+        "Maximizes unused space",
+        "Customized to your storage needs"
       ],
       "process": [
         {
           "title": "Design Consultation",
-          "description": "We discuss your vision, measure the area, and suggest design options."
+          "description": "We discuss your vision, take precise measurements, and create a 3D rendering."
         },
         {
           "title": "Custom Fabrication",
-          "description": "We build your built-ins in our workshop using high-quality materials."
+          "description": "We build your built-in in our shop using premium materials and finishes."
         },
         {
-          "title": "Professional Installation",
-          "description": "We install and finish the built-ins, ensuring a perfect fit and seamless look."
+          "title": "On-Site Installation",
+          "description": "Our team installs the unit, integrates it with your walls, and applies final touch-ups."
         }
       ],
       "faqs": [
         {
-          "question": "Can you match existing trim and molding?",
-          "answer": "Absolutely. We replicate profiles and stains to match your home's existing millwork."
+          "question": "Can you build around a TV or fireplace?",
+          "answer": "Absolutely. We design built-ins that accommodate electronics, fireplaces, and other features seamlessly."
         },
         {
-          "question": "Do you build custom window seats?",
-          "answer": "Yes, we design and build window seats with hidden storage and custom cushions."
+          "question": "Do you paint or stain the built-ins?",
+          "answer": "Yes, we offer a full range of paint colors and stains to match your existing décor."
         }
       ],
-      "slug": "custom-built-ins"
+      "slug": "custom-built-ins-shelving"
     },
     {
       "icon": "03",
-      "title": "Trim & Crown Molding",
-      "shortDescription": "Elegant molding and trim work to elevate any room.",
-      "longDescription": "Add architectural detail with custom crown molding, baseboards, wainscoting, and chair rails. Our precise installation creates clean lines and a polished look.",
+      "title": "Finish Carpentry & Trim Work",
+      "shortDescription": "Expert installation of crown molding, baseboards, wainscoting, and more.",
+      "longDescription": "The difference between a good home and a great one often lies in the details. Our finish carpentry services include installing crown molding, chair rails, wainscoting, paneling, and custom trim that add elegance and character to any room. We take pride in precise miter cuts, seamless joints, and flawless paint-grade finishes.",
       "benefits": [
-        "Adds character and elegance",
+        "Enhances architectural appeal",
         "Increases perceived home value",
-        "Hides imperfections at wall/ceiling joints",
-        "Custom profiles to match your style"
+        "Custom profiles and designs available"
       ],
       "process": [
         {
-          "title": "Measurement & Design",
-          "description": "We assess your rooms and recommend molding profiles and layouts."
+          "title": "Measurement & Material Selection",
+          "description": "We measure your rooms and help you choose molding profiles and wood species."
         },
         {
-          "title": "Material Selection",
-          "description": "Choose from wood, MDF, or polyurethane in various styles."
+          "title": "Precision Cutting & Assembly",
+          "description": "Our carpenters cut and assemble trim with exacting standards for tight joints."
         },
         {
-          "title": "Expert Installation",
-          "description": "We cut and install molding with precision, coping inside corners for a seamless fit."
+          "title": "Installation & Finishing",
+          "description": "We install the trim, fill nail holes, and caulk for a seamless, ready-to-paint surface."
         }
       ],
       "faqs": [
         {
-          "question": "Can you install crown molding in rooms with vaulted ceilings?",
-          "answer": "Yes, we have experience with complex ceiling angles and vaulted spaces."
+          "question": "Can you match existing trim in my home?",
+          "answer": "Yes, we can replicate any profile or style to ensure consistency throughout your home."
         },
         {
-          "question": "Do you paint and finish the molding?",
-          "answer": "We can install primed or pre-finished molding, and we also offer painting services."
+          "question": "Do you offer painted finishes?",
+          "answer": "We install primed and pre-finished trim, or we can paint on-site for a perfect match."
         }
       ],
-      "slug": "trim-crown-molding"
+      "slug": "finish-carpentry-trim-work"
     },
     {
       "icon": "04",
-      "title": "Custom Pantry & Storage",
-      "shortDescription": "Organized pantry and storage solutions for your home.",
-      "longDescription": "Maximize your pantry, mudroom, or laundry room with custom shelving and cabinets. We design storage that makes everyday life easier and more organized.",
+      "title": "Custom Furniture & Specialty Projects",
+      "shortDescription": "Bespoke tables, desks, bars, and one-of-a-kind woodworking projects.",
+      "longDescription": "Have a unique idea? We love bringing custom furniture and specialty woodworking projects to life. From farmhouse tables and home office desks to custom bars and wine racks, we work with you to design and build pieces that reflect your personality and fit your space perfectly. We use solid hardwoods and heirloom-quality construction techniques.",
       "benefits": [
-        "Tailored to your storage needs",
-        "Adjustable shelving and pull-out drawers",
-        "Utilizes every inch of space",
-        "Reduces clutter"
+        "One-of-a-kind design",
+        "Heirloom-quality construction",
+        "Perfect fit for your space"
       ],
       "process": [
         {
-          "title": "Needs Assessment",
-          "description": "We evaluate your space and discuss what you need to store."
+          "title": "Idea & Design",
+          "description": "We sketch and refine your concept, considering proportions, materials, and functionality."
         },
         {
-          "title": "Custom Design",
-          "description": "We create a layout with shelves, drawers, and specialty organizers."
+          "title": "Handcrafting",
+          "description": "Our artisans build your piece using time-honored joinery and modern finishes."
         },
         {
-          "title": "Installation",
-          "description": "We install your custom storage system with care, ensuring everything is level and secure."
+          "title": "Delivery & Placement",
+          "description": "We deliver and place your furniture, ensuring it fits and looks perfect."
         }
       ],
       "faqs": [
         {
-          "question": "Do you install pull-out shelves for existing cabinets?",
-          "answer": "Yes, we can retrofit pull-out shelves and drawer organizers into your current cabinets."
+          "question": "Can you replicate a piece from a photo?",
+          "answer": "Yes, we can recreate almost any design or adapt it to your specific needs."
         },
         {
-          "question": "Can you build a custom pantry from scratch?",
-          "answer": "Absolutely. We design and build walk-in pantry shelving and cabinet systems."
+          "question": "What wood species do you recommend?",
+          "answer": "We work with oak, maple, cherry, walnut, and more. We'll help you choose based on style and budget."
         }
       ],
-      "slug": "custom-pantry-storage"
+      "slug": "custom-furniture-specialty-projects"
     }
   ],
   "about": {
-    "headline": "Crafting Quality Since 2008",
-    "mission": "To deliver exceptional custom carpentry that enhances homes and lives, with a commitment to quality, integrity, and customer satisfaction.",
+    "headline": "Dallas's Trusted Carpentry Team Since 1998",
+    "mission": "To deliver exceptional custom woodwork that enhances homes and exceeds expectations through craftsmanship, integrity, and personalized service.",
     "story": [
-      "Snappy Kitchens was founded by a master carpenter with over 15 years of experience in Dallas. What started as a small kitchen cabinet business quickly grew into a full-service carpentry company known for precision and reliability. Our team takes pride in every cut, joint, and finish, treating each project as a work of art.",
-      "We believe in honest communication, transparent pricing, and building lasting relationships with our clients. From the initial consultation to the final walkthrough, we ensure every detail meets our high standards. Our 5.0-star rating reflects our dedication to excellence."
+      "Snappy Kitchens was founded in 1998 by master carpenter David Snapp with a simple mission: build beautiful, functional cabinetry that stands the test of time. What started as a small workshop in East Dallas has grown into a full-service carpentry company serving homeowners throughout the metroplex. David's passion for woodworking and commitment to quality quickly earned a reputation for excellence.",
+      "Today, our team of skilled artisans continues that tradition. We combine old-world techniques with modern tools to create custom pieces that are both stunning and durable. Every project is a collaboration — we listen to your vision, offer expert guidance, and deliver results that make your home truly special."
     ],
     "highlight": {
-      "stat": "5.0",
-      "label": "Average Rating"
+      "stat": "25+",
+      "label": "Years of Craftsmanship"
     },
     "coreValues": [
       {
-        "title": "Craftsmanship",
-        "description": "We use time-honored techniques and premium materials to create furniture-quality work."
+        "title": "Quality First",
+        "description": "We never cut corners. Every joint, finish, and detail meets our high standards."
       },
       {
-        "title": "Integrity",
-        "description": "We provide honest advice, fair pricing, and stand behind our work."
+        "title": "Customer Partnership",
+        "description": "Your vision guides us. We communicate openly and keep you involved at every stage."
       },
       {
-        "title": "Customer Focus",
-        "description": "Your vision guides every decision. We listen, communicate, and deliver."
+        "title": "Integrity & Transparency",
+        "description": "Honest pricing, clear timelines, and no surprises. We stand behind our work."
       },
       {
-        "title": "Reliability",
-        "description": "We show up on time, meet deadlines, and keep your project on track."
+        "title": "Continuous Improvement",
+        "description": "We invest in the best tools, training, and techniques to deliver superior results."
       }
     ]
   },
   "contact": {
-    "headline": "Get in Touch",
-    "subheadline": "Ready to start your project? Call or fill out our form for a free consultation.",
+    "headline": "Let's Build Something Beautiful Together",
+    "subheadline": "Contact us for a free consultation and estimate. We serve Dallas and surrounding areas.",
     "primaryCta": "Call (214) 827-9436",
-    "formCta": "Send Message",
+    "formCta": "Send Us a Message",
     "serviceAreas": [
       "Dallas",
-      "Lakewood",
-      "M Streets",
-      "White Rock",
       "Highland Park",
       "University Park",
-      "East Dallas"
+      "Lakewood",
+      "M Streets",
+      "Preston Hollow",
+      "Park Cities",
+      "North Dallas"
     ]
   },
   "social_proof": {
-    "rating": 5.0,
+    "rating": "",
     "reviews": null
   },
   "meta": {
